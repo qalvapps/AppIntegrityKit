@@ -132,6 +132,19 @@ environment with separate records and policy.
 
 ## Known residual risk
 
+### Optional customer credential storage
+
+The separate [vault product](../CREDENTIAL-VAULT.md) stores opaque host-owned
+credentials, never attestation authority by default. Exact service/account/group
+queries prevent broad Keychain matching. Native failures are non-destructive;
+sync is disabled and unlocked device-only protection is explicit. The host must
+preserve provider binding and send a BYOK key only to its selected HTTPS provider
+after consent. Keys remain observable by that provider and exist in app/request
+memory during use; local storage cannot protect a compromised process/OS or
+provide guaranteed Swift-buffer zeroization. There is no claim that keys never
+leave the device, no network implementation in the vault and no generic
+production/security acceptance implied for existing attestation consumers.
+
 - A sufficiently compromised operating system may proxy legitimate assertions.
 - A stolen live session can be used until expiry or revocation.
 - A stolen unused delegated grant can authorize its one bounded operation until

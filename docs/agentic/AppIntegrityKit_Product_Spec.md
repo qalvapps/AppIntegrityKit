@@ -37,12 +37,15 @@ shipping a reusable backend credential in an app binary.
   pool mutation linearizable across a containing app and its extensions while
   retaining raw authority only in Keychain.
 - Cryptographic verification primitives and framework-neutral server ports.
+- Optional separate `StudioCredentialVault` SwiftPM product for local,
+  device-only opaque credentials; no attestation or provider networking dependency.
 
 ## Out of scope
 
 - Human login or account management.
 - StoreKit product definitions or product-specific entitlement policy.
-- Product-specific rate limits, data APIs, or provider credentials.
+- Product-specific rate limits, data APIs, provider credential policy or transport.
+  The optional local vault is storage only, not a provider integration.
 - Product-specific grant pool sizes, lifetimes, endpoint operations, quotas,
   cost admission, or persistence adapters.
 - Product App Group identifiers, coordination locations, queue policy, or user

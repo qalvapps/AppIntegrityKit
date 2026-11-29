@@ -116,6 +116,13 @@ cryptographic primitive prevents accidental double hashing.
 
 ## Distribution
 
+The opt-in [StudioCredentialVault](../CREDENTIAL-VAULT.md) SwiftPM product is a
+separate dependency-free target. It does not participate in App Attest, read
+existing integrity/session/grant records or alter existing defaults. Its actor
+scopes every operation to an explicit service/account/signed access group and
+uses non-synchronizable `WhenUnlockedThisDeviceOnly` data. Provider networking,
+consent and per-provider key selection remain host responsibilities.
+
 SwiftPM is primary. `scripts/make_xcframework.sh` creates an XCFramework for
 binary consumers, and `scripts/create_docs.sh` generates DocC. Neither artifact
 contains product configuration or credentials.

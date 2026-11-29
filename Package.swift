@@ -12,9 +12,12 @@ let package = Package(
         .library(
             name: "AppIntegrityKit",
             targets: ["AppIntegrityKit"]
-        )
+        ),
+        .library(name: "StudioCredentialVault", targets: ["StudioCredentialVault"])
     ],
     targets: [
+        .target(name: "StudioCredentialVault"),
+        .testTarget(name: "StudioCredentialVaultTests", dependencies: ["StudioCredentialVault"]),
         .target(
             name: "AppIntegrityKit",
             path: "AppIntegrityKit",
