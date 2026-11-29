@@ -1,5 +1,9 @@
 # AppIntegrityKit
 
+Optional companion: [StudioCredentialVault](docs/CREDENTIAL-VAULT.md) provides
+device-only local secret storage through a separate SwiftPM product. Existing
+attestation consumers and protocols are unchanged; adoption is explicit.
+
 AppIntegrityKit is Qalv's reusable Apple App Attest client and server-verifier
 product. It gives first-party Apple apps a versioned way to register an
 attested installation and exchange assertions for short-lived, product-scoped

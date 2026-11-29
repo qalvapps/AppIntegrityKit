@@ -97,6 +97,15 @@ configuration or release workflow that AppIntegrityKit must support indefinitely
   configured residual grant-expiry window.
 - [ ] Verify physical development behavior and TestFlight production behavior.
 
+## Optional credential storage companion
+
+- [x] Add independent `StudioCredentialVault` SwiftPM product, with no change
+  to current AppIntegrityKit target defaults, records or wire bytes.
+- [x] Cover scoped device-only native queries and non-destructive status handling
+  with synthetic tests.
+- [ ] Complete consuming-app legacy-record/native signed-host compatibility.
+- [ ] Verify physical-device lock/unlock behavior before claiming that acceptance.
+
 ## Release sequence
 
 - `0.1.0`: GoodTides physical-device reference implementation.
