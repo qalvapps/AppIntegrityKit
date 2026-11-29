@@ -69,6 +69,15 @@ The skill is an execution aid, not a specification. This repository's product
 specification, threat model, versioned protocol, architecture, and release
 checklist remain authoritative.
 
+## Direct customer-funded model requests
+
+Apps using a person's own model-provider key can use the separate
+[StudioAIKit package](https://github.com/qalvapps/StudioAIKit/tree/0.1.0).
+[The BYOK integration guide](docs/agentic/BYOK_Integration.md) explains its
+boundary with app integrity and purchase access. This documentation does not
+add an AppIntegrityKit dependency, change existing consumers or make direct
+provider calls attested backend operations.
+
 ## Swift Package
 
 For adoption on another machine, start with the [integration handover](docs/INTEGRATION-HANDOFF.md).

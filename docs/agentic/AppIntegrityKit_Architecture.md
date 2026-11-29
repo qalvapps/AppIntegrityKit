@@ -114,6 +114,14 @@ Apple. For protocol v1, the service layer derives those bytes as
 `SHA256(base64url_decode(challenge))`; keeping that derivation outside the
 cryptographic primitive prevents accidental double hashing.
 
+## Customer-owned model provider integration
+
+The additive [BYOK integration guide](BYOK_Integration.md) describes the separate
+StudioAIKit/MealLedger direct-provider boundary. Customer-funded provider calls
+do not consume or forward AppIntegrity sessions. No package dependency, API,
+default, credential record or v1 protocol byte changes; existing consumers do
+not require migration.
+
 ## Distribution
 
 SwiftPM is primary. `scripts/make_xcframework.sh` creates an XCFramework for
